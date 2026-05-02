@@ -1,0 +1,15 @@
+<resources>
+    <string name="jenson">Дженсон</string>
+    <string name="kimi">Кими</string>
+    <string name="fernando">Фернандо</string>
+    <string name="skip">пропустить</string>
+    <string name="correct">Правильно!</string>
+    <string name="wrong">Ошибка</string>
+    <string name="continue_">Продолжить</string>
+    <string name="close_app_button">закрыть приложение</string>
+    <string name="correct_answer_icon">иконка правильного ответа</string>
+    <string name="goida">Гойда</string>
+    <string name="app_name">Угадайка</string>
+    <string name="location">Запрос локации</string>
+    <string name="seconds_in_app">Секунд работа</string>
+</resources>

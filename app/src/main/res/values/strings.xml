@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Guesser</string>
+    <string name="fortnite" translatable="false">Fortnite</string>
+    <string name="jenson">Jenson</string>
+    <string name="kimi">Kimi</string>
+    <string name="fernando">Fernando</string>
+    <string name="_1" translatable="false">1</string>
+    <string name="_2" translatable="false">2</string>
+    <string name="_3" translatable="false">3</string>
+    <string name="_4" translatable="false">4</string>
+    <string name="skip">skip</string>
+    <string name="correct">Correct!</string>
+    <string name="wrong">Wrong!</string>
+    <string name="continue_">Continue</string>
+    <string name="close_app_button">close app</string>
+    <string name="correct_answer_icon">Correct answer icon</string>
+    <string name="goida">Goida</string>
+    <string name="location">Ask for location</string>
+    <string name="seconds_in_app">Seconds in app:</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextViewVariantStyle" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">16sp</item>
+        <item name="fontFamily">@font/rubik_regular</item>
+        <item name="android:textColor">@color/TextViewLayoutTextColor</item>
+
+    </style>
+
+    <style name="practise" parent="TextViewVariantStyle">
+        <item name="android:textSize">22sp</item>
+    </style>
+
+</resources>
